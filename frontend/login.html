@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In – CorpFlow Smart Company Management</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="login-page">
+    <section class="login-hero">
+      <div class="login-hero-brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 9h1"/><path d="M14 9h1"/><path d="M9 13h1"/><path d="M14 13h1"/>
+          </svg>
+        </div>
+        <div>
+          <strong>CorpFlow</strong>
+          <div style="font-size:12px;opacity:.78;">Smart Company Management System</div>
+        </div>
+      </div>
+
+      <div class="login-hero-copy">
+        <h1>Run clients, teams, payroll &amp; tasks in one clean workspace.</h1>
+        <p>Role-based access ensures administrators manage company-wide operations while employees stay focused on their own tasks, attendance, leaves, payslips, and assigned clients.</p>
+
+        <div class="login-features">
+          <div class="login-feature">
+            <strong>CRM &amp; Projects</strong>
+            <span>Client pipelines, follow-ups, linked project delivery</span>
+          </div>
+          <div class="login-feature">
+            <strong>Employee Management</strong>
+            <span>Directory, attendance, leaves &amp; printable payslips</span>
+          </div>
+          <div class="login-feature">
+            <strong>Task Tracking</strong>
+            <span>Priorities, deadlines &amp; real-time status updates</span>
+          </div>
+          <div class="login-feature">
+            <strong>Smart Notifications</strong>
+            <span>Assignments, 24-hour deadlines &amp; leave decisions</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="font-size:12px;opacity:.68;position:relative;z-index:1;">
+        &copy; <span id="year"></span> CorpFlow Enterprise Suite &middot; Protected by JWT httpOnly Authentication
+      </div>
+    </section>
+
+    <section class="login-form-panel">
+      <div class="login-card">
+        <h2>Welcome back</h2>
+        <p class="subtitle">Sign in with your company account. Accounts are provisioned by your administrator.</p>
+
+        <div id="login-error" class="form-error hidden" role="alert"></div>
+
+        <form id="login-form" novalidate>
+          <div class="form-group mb-3">
+            <label class="form-label" for="email">Work Email <span class="req">*</span></label>
+            <input class="form-control" type="email" id="email" name="email" placeholder="name@corpflow.com" autocomplete="email" required />
+          </div>
+
+          <div class="form-group mb-4">
+            <label class="form-label" for="password">Password <span class="req">*</span></label>
+            <div style="position:relative;">
+              <input class="form-control" type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required style="padding-right:64px;" />
+              <button type="button" id="toggle-pwd" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);border:none;background:transparent;color:var(--primary);font-size:12px;font-weight:600;">Show</button>
+            </div>
+          </div>
+
+          <button type="submit" id="login-btn" class="btn btn-primary w-full" style="padding:11px 16px;font-size:14px;">
+            Sign In to CorpFlow
+          </button>
+        </form>
+
+        <div class="demo-box">
+          <div class="demo-box-title">Quick Fill Demo Credentials (after seeding)</div>
+          <div class="demo-btn-row">
+            <button type="button" class="btn btn-secondary btn-sm" data-demo-email="admin@corpflow.com" data-demo-pwd="Admin@123">Admin</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-demo-email="priya.sharma@corpflow.com" data-demo-pwd="Employee@123">Employee 1 (Priya)</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-demo-email="rohan.verma@corpflow.com" data-demo-pwd="Employee@123">Employee 2 (Rohan)</button>
+          </div>
+          <p class="form-hint mt-2">No public sign-up. Contact your Admin for account creation.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>
